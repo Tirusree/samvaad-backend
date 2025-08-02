@@ -1,0 +1,37 @@
+{
+    "testuser": {
+        "hashed_password": "$2b$12$KawOjqjUkORbJEBXMmTsj.2KMyXZzlqwZ6Os3r/V9i7F.SbpylDNK",
+        "partner_name": "Assistant",
+        "created_at": "2025-07-25T17:05:53.440373+00:00"
+    },
+    "sreevenkatesh": {
+        "hashed_password": "$2b$12$1Mx5iC7Qnmu4Iou2PaHIQOXtetIa9RUjz5cpN1gfgUSLJAkz2D8ey",
+        "partner_name": "Thejas",
+        "created_at": "2025-07-25T17:41:31.673014+00:00",
+        "memories": [
+            {
+                "id": "66b7e384",
+                "content": "remember that i like blue colour",
+                "timestamp": "2025-07-26T16:49:11.331073",
+                "tags": [
+                    "preferences"
+                ]
+            }
+        ]
+    },
+    "Thejas": {
+        "hashed_password": "$2b$12$NllNUHXeBACLTj/qEBg7FeQH3unWLghcFJN0JwiBqIKFR.D0x0Arm",
+        "partner_name": "Sreevenkatesh",
+        "created_at": "2025-08-01T16:35:56.653016+00:00",
+        "memories": [
+            {
+                "id": "8a0d243c",
+                "content": "I like blue color\"",
+                "timestamp": "2025-08-02T00:16:24.890698",
+                "tags": [
+                    "preferences"
+                ]
+            }
+        ]
+    }
+}
